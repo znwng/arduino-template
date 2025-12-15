@@ -1,0 +1,19 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/avr-gcc",
+      "-c",
+      "-mmcu=atmega328p",
+      "-DF_CPU=16000000UL",
+      "-Os",
+      "-Wall",
+      "-Iinclude",
+      "-o",
+      "main.elf",
+      "src/main.c"
+    ],
+    "directory": "/home/zenwing/topo/arduino_scripts/template",
+    "file": "/home/zenwing/topo/arduino_scripts/template/src/main.c",
+    "output": "/home/zenwing/topo/arduino_scripts/template/main.elf"
+  }
+]

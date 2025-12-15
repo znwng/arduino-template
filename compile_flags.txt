@@ -1,0 +1,5 @@
+-mmcu=atmega328p
+-DF_CPU=16000000UL
+-Iinclude
+-I/usr/lib/avr/include
+
